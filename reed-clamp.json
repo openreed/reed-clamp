@@ -1,0 +1,14 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "Snug 1.4 mm": {
+            "JawGap": "1.4"
+        },
+        "Standard 1.8 mm": {
+            "JawGap": "1.8"
+        },
+        "Gentle 2.2 mm": {
+            "JawGap": "2.2"
+        }
+    }
+}
